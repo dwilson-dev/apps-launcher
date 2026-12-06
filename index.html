@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>apps.inoxtos.com</title>
+<style>
+:root{--bg:#0f1420;--card:#1a2133;--text:#e8ecf4;--muted:#9aa5bd}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+header{text-align:center;padding:48px 16px 16px}
+h1{margin:0;font-size:2rem}
+header p{color:var(--muted);margin:8px 0 0}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px;max-width:1000px;margin:24px auto;padding:0 20px}
+a.card{display:block;background:var(--card);border-radius:16px;padding:24px;text-align:center;text-decoration:none;color:inherit;border:1px solid #263050;transition:transform .15s,border-color .15s}
+a.card:hover{transform:translateY(-4px);border-color:var(--c)}
+.icon{width:84px;height:84px;margin:0 auto 14px;border-radius:20px;display:grid;place-items:center;font-size:42px;background:var(--c)}
+.icon img{width:100%;height:100%;object-fit:cover;border-radius:20px}
+.name{font-weight:600;font-size:1.1rem}.desc{color:var(--muted);font-size:.9rem;margin-top:4px}
+</style></head><body>
+<header><h1>apps.inoxtos.com</h1><p>All my apps in one place</p></header>
+<main id="grid"></main>
+<script>
+fetch('sites.json').then(r=>r.json()).then(list=>{
+  const g=document.getElementById('grid');
+  list.forEach(s=>{
+    const a=document.createElement('a');a.className='card';a.href=s.url;a.style.setProperty('--c',s.color||'#2b7de9');
+    const i=document.createElement('div');i.className='icon';
+    if(s.image){const im=document.createElement('img');im.src=s.image;im.alt='';i.appendChild(im)}else i.textContent=s.emoji||'🔗';
+    const n=document.createElement('div');n.className='name';n.textContent=s.name;
+    const d=document.createElement('div');d.className='desc';d.textContent=s.desc||'';
+    a.append(i,n,d);g.appendChild(a);
+  });
+});
+</script></body></html>
