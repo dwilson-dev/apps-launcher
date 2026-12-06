@@ -1,9 +1,51 @@
 [
-  {"name":"review","url":"https://review.inoxtos.com","desc":"Review","emoji":"🔍","color":"#6c5ce7"},
-  {"name":"paper","url":"https://paper.inoxtos.com","desc":"Paper documents","emoji":"📄","color":"#d98324"},
-  {"name":"receipts","url":"https://receipts.inoxtos.com","desc":"Receipts","emoji":"🧾","color":"#2f9e8f"},
-  {"name":"scan","url":"https://scan.inoxtos.com","desc":"Scanning","emoji":"📷","color":"#ea4b71"},
-  {"name":"inventory","url":"https://inventory.inoxtos.com","desc":"Inventory","emoji":"📦","color":"#3b9c5a"},
-  {"name":"crm","url":"https://crm.realchangework.com","desc":"Customers","emoji":"🤝","color":"#2b7de9"},
-  {"name":"invoice","url":"https://finance.realchangework.com","desc":"Invoicing","emoji":"💵","color":"#8e44ad"}
+  {
+    "name": "review",
+    "url": "https://review.inoxtos.com",
+    "desc": "Review",
+    "emoji": "\ud83d\udd0d",
+    "color": "#6c5ce7"
+  },
+  {
+    "name": "paper",
+    "url": "https://paper.inoxtos.com",
+    "desc": "Paper documents",
+    "emoji": "\ud83d\udcc4",
+    "color": "#d98324"
+  },
+  {
+    "name": "receipts",
+    "url": "https://receipts.inoxtos.com",
+    "desc": "Receipts",
+    "emoji": "\ud83e\uddfe",
+    "color": "#2f9e8f"
+  },
+  {
+    "name": "scan",
+    "url": "https://scan.inoxtos.com",
+    "desc": "Photograph",
+    "emoji": "\ud83d\udcf7",
+    "color": "#ea4b71"
+  },
+  {
+    "name": "inventory",
+    "url": "https://inv.inoxtos.com",
+    "desc": "Home Inventory",
+    "emoji": "\ud83d\udce6",
+    "color": "#3b9c5a"
+  },
+  {
+    "name": "crm",
+    "url": "https://crm.realchangework.com",
+    "desc": "Customers",
+    "emoji": "\ud83e\udd1d",
+    "color": "#2b7de9"
+  },
+  {
+    "name": "invoice",
+    "url": "https://finance.realchangework.com",
+    "desc": "Invoicing",
+    "emoji": "\ud83d\udcb5",
+    "color": "#8e44ad"
+  }
 ]
