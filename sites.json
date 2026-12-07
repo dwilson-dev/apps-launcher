@@ -47,5 +47,12 @@
     "desc": "Invoicing",
     "emoji": "\ud83d\udcb5",
     "color": "#8e44ad"
+  },
+  {
+    "name": "console",
+    "url": "https://console.inoxtos.com",
+    "desc": "Start/stop apps",
+    "emoji": "\u23ef",
+    "color": "#c0392b"
   }
 ]
