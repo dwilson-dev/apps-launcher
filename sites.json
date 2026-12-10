@@ -56,6 +56,13 @@
     "color": "#e67e22"
   },
   {
+    "name": "mileagewatch",
+    "url": "https://mileagewatch.realchangework.com",
+    "desc": "Mileage check",
+    "emoji": "\ud83d\ude97",
+    "color": "#16a085"
+  },
+  {
     "name": "console",
     "url": "https://console.inoxtos.com",
     "desc": "Start/stop apps",
