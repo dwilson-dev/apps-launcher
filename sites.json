@@ -49,6 +49,13 @@
     "color": "#8e44ad"
   },
   {
+    "name": "expensewatch",
+    "url": "https://expensewatch.realchangework.com",
+    "desc": "Missing receipts",
+    "emoji": "\ud83e\uddfe",
+    "color": "#e67e22"
+  },
+  {
     "name": "console",
     "url": "https://console.inoxtos.com",
     "desc": "Start/stop apps",
