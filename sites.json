@@ -63,6 +63,13 @@
     "color": "#16a085"
   },
   {
+    "name": "closechecklist",
+    "url": "https://closechecklist.realchangework.com",
+    "desc": "Month-end close",
+    "emoji": "\u2705",
+    "color": "#1b7f3a"
+  },
+  {
     "name": "console",
     "url": "https://console.inoxtos.com",
     "desc": "Start/stop apps",
