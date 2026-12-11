@@ -43,10 +43,17 @@
   },
   {
     "name": "invoice",
-    "url": "https://finance.realchangework.com",
+    "url": "https://invoices.realchangework.com",
     "desc": "Invoicing",
     "emoji": "\ud83d\udcb5",
     "color": "#8e44ad"
+  },
+  {
+    "name": "books",
+    "url": "https://books.realchangework.com",
+    "desc": "Bookkeeping",
+    "emoji": "\ud83d\udcd2",
+    "color": "#2c3e50"
   },
   {
     "name": "expensewatch",
